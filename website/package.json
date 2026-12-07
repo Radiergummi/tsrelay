@@ -27,7 +27,7 @@
     "@tailwindcss/vite": "^4.3.3",
     "@types/hast": "^3.0.5",
     "@types/mdast": "^4.0.4",
-    "astro": "^7.4.1",
+    "astro": "^7.4.7",
     "pagefind": "^1.5.2",
     "sirv": "^3.0.2",
     "tailwindcss": "^4.3.3",
